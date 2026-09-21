@@ -1,0 +1,16 @@
+[package]
+name = "anchor-state"
+edition = { workspace = true }
+rust-version = { workspace = true }
+version = { workspace = true }
+publish = { workspace = true }
+
+[dependencies]
+thiserror = "2.0.20"
+anchor-codec = { path = "../codec" }
+anchor-identity = { path = "../identity" }
+
+[dev-dependencies]
+anchor-testing = { path = "../testing" }
+anyhow = "1.0.104"
+ed25519-dalek = "3.0.0"

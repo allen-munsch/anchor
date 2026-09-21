@@ -1,0 +1,362 @@
+{
+  "derived_ids": {
+    "device_ids": [
+      {
+      "expected": "9d48c4d01cd5bf640bbd49dc9d6f2b5b3998579f312a6316386da6a135350db0",
+        "public_key": {
+          "algorithm": "ed25519",
+          "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+        }
+      }
+    ],
+    "event_ids": [
+      {
+      "expected": "74766f670b629653e47c2440c14247f0431cc9ef1f0f93e0f826bd7f866ef1dc",
+        "signed_identity_event": {
+          "event": {
+            "action": {
+              "control_keys": [
+                {
+                  "algorithm": "ed25519",
+                  "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+                }
+              ],
+              "control_threshold": 1,
+              "kind": "rotate_control",
+              "next_key_commitment": "5a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6"
+            },
+            "identity": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+            "previous": "707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+            "sequence": 1
+          },
+          "kind": "ordinary",
+          "signatures": [
+            {
+              "algorithm": "ed25519",
+              "key_index": 0,
+              "signature": "01010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101"
+            }
+          ]
+        }
+      },
+      {
+      "expected": "26f9360f9bee9ab1a574825c569e4e68d5768487fcf47df537b1f95da68ad97f",
+        "signed_identity_event": {
+          "configuration": {
+            "control_keys": [
+              {
+                "algorithm": "ed25519",
+                "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+              }
+            ],
+            "control_threshold": 1,
+            "next_key_commitment": "5a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6"
+          },
+          "kind": "inception",
+          "signatures": [
+            {
+              "algorithm": "ed25519",
+              "key_index": 0,
+              "signature": "01010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101"
+            }
+          ]
+        }
+      }
+    ],
+    "event_signature_targets": [
+      {
+      "expected": "a65add30a785a309a43c74b177c9088dfeeccb428f60b0dab1315a4d0ef1728c",
+        "identity_event": {
+          "action": {
+            "control_keys": [
+              {
+                "algorithm": "ed25519",
+                "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+              }
+            ],
+            "control_threshold": 1,
+            "kind": "rotate_control",
+            "next_key_commitment": "5a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6"
+          },
+          "identity": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+          "previous": "707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+          "sequence": 1
+        }
+      }
+    ],
+    "identity_ids": [
+      {
+      "expected": "f765e4125b2bb49c356a5316fdaf4c8c410544e0fd2405551aee3b0b0e1c3d36",
+        "inception_configuration": {
+          "control_keys": [
+            {
+              "algorithm": "ed25519",
+              "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+            }
+          ],
+          "control_threshold": 1,
+          "next_key_commitment": "5a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6"
+        }
+      }
+    ],
+    "inception_signature_targets": [
+      {
+      "expected": "c59277c783aa39202aa12e18f634e371f844c946036e076b44b35869308e7109",
+        "inception_configuration": {
+          "control_keys": [
+            {
+              "algorithm": "ed25519",
+              "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+            }
+          ],
+          "control_threshold": 1,
+          "next_key_commitment": "5a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6"
+        }
+      }
+    ],
+    "next_key_commitments": [
+      {
+      "expected": "04d11bf38cb0fec6692b21948bb0f0e798d9dbe9d8bf71fa0a72ad170e5db49a",
+        "key_set": {
+          "keys": [
+            {
+              "algorithm": "ed25519",
+              "key": "101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f"
+            }
+          ],
+          "threshold": 1
+        }
+      }
+    ]
+  },
+  "device_ids": [
+    {
+      "bytes": "deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
+      "canonical": "5820deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef"
+    },
+    {
+      "bytes": "0100000000000000000000000000000000000000000000000000000000000000",
+      "canonical": "58200100000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "event_ids": [
+    {
+      "bytes": "3e3d3c3b3a393837363534333231302f2e2d2c2b2a292827262524232221201f",
+      "canonical": "58203e3d3c3b3a393837363534333231302f2e2d2c2b2a292827262524232221201f"
+    },
+    {
+      "bytes": "0000000000000000000000000000000000000000000000000000000000000000",
+      "canonical": "58200000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "event_signature_targets": [
+    {
+      "bytes": "808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9f",
+      "canonical": "5820808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9f"
+    },
+    {
+      "bytes": "3333333333333333333333333333333333333333333333333333333333333333",
+      "canonical": "58203333333333333333333333333333333333333333333333333333333333333333"
+    }
+  ],
+  "identity_events": [
+    {
+      "action": {
+        "control_keys": [
+          {
+            "algorithm": "ed25519",
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+          }
+        ],
+        "control_threshold": 1,
+        "kind": "rotate_control",
+        "next_key_commitment": "5a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6"
+      },
+      "canonical": "85005820606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f015820707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f82008282018182005820000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f58205a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6",
+      "identity": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+      "previous": "707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+      "sequence": 1
+    },
+    {
+      "action": {
+        "device_key": {
+          "algorithm": "ed25519",
+          "key": "101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f"
+        },
+        "kind": "authorize_device"
+      },
+      "canonical": "85005820606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f015820707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f82018182005820101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f",
+      "identity": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+      "previous": "707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+      "sequence": 1
+    },
+    {
+      "action": {
+        "device_id": "808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9f",
+        "kind": "revoke_device"
+      },
+      "canonical": "85005820606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f015820707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f8202815820808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9f",
+      "identity": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+      "previous": "707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+      "sequence": 1
+    },
+    {
+      "action": {
+        "kind": "deactivate"
+      },
+      "canonical": "85005820606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f015820707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f820380",
+      "identity": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+      "previous": "707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+      "sequence": 1
+    },
+    {
+      "action": {
+        "credential_hash": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+        "kind": "revoke_credential"
+      },
+      "canonical": "85005820606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f015820707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f8205815820c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+      "identity": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+      "previous": "707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+      "sequence": 1
+    },
+    {
+      "action": {
+        "credential_hash": "e0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+        "kind": "commit_credential"
+      },
+      "canonical": "85005820606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f015820707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f8204815820e0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "identity": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+      "previous": "707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f",
+      "sequence": 1
+    }
+  ],
+  "identity_ids": [
+    {
+      "bytes": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "canonical": "5820000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+    },
+    {
+      "bytes": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "canonical": "5820ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    }
+  ],
+  "inception_configurations": [
+    {
+      "canonical": "830082018182005820000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f58205a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6",
+      "control_keys": [
+        {
+          "algorithm": "ed25519",
+          "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+        }
+      ],
+      "control_threshold": 1,
+      "next_key_commitment": "5a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6"
+    }
+  ],
+  "inception_signature_targets": [
+    {
+      "bytes": "606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f",
+      "canonical": "5820606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f"
+    },
+    {
+      "bytes": "2222222222222222222222222222222222222222222222222222222222222222",
+      "canonical": "58202222222222222222222222222222222222222222222222222222222222222222"
+    }
+  ],
+  "key_sets": [
+    {
+      "canonical": "82018182005820000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "keys": [
+        {
+          "algorithm": "ed25519",
+          "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+        }
+      ],
+      "threshold": 1
+    },
+    {
+      "canonical": "82028282005820000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f8201582102000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "keys": [
+        {
+          "algorithm": "ed25519",
+          "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+        },
+        {
+          "algorithm": "p256",
+          "key": "02000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+        }
+      ],
+      "threshold": 2
+    }
+  ],
+  "key_signatures": [
+    {
+      "algorithm": "ed25519",
+      "canonical": "820182005840000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "key_index": 1,
+      "signature": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f"
+    },
+    {
+      "algorithm": "p256",
+      "canonical": "820782015840aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "key_index": 7,
+      "signature": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "next_key_commitments": [
+    {
+      "bytes": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+      "canonical": "5820404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f"
+    },
+    {
+      "bytes": "7777777777777777777777777777777777777777777777777777777777777777",
+      "canonical": "58207777777777777777777777777777777777777777777777777777777777777777"
+    }
+  ],
+  "public_keys": [
+    {
+      "algorithm": "ed25519",
+      "canonical": "82005820000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+    },
+    {
+      "algorithm": "p256",
+      "canonical": "8201582102000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+      "key": "02000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+    }
+  ],
+  "signatures": [
+    {
+      "algorithm": "ed25519",
+      "canonical": "82005840000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+      "signature": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f"
+    },
+    {
+      "algorithm": "p256",
+      "canonical": "82015840aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "signature": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "signed_inceptions": [
+    {
+      "canonical": "82830082018182005820000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f58205a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a68182008200584001010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101",
+      "configuration": {
+        "control_keys": [
+          {
+            "algorithm": "ed25519",
+            "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+          }
+        ],
+        "control_threshold": 1,
+        "next_key_commitment": "5a1aeb8053e2d2f25cb9860d7c729a49223c4a9456d60f802efd1d90081530a6"
+      },
+      "signatures": [
+        {
+          "algorithm": "ed25519",
+          "key_index": 0,
+          "signature": "01010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101"
+        }
+      ]
+    }
+  ]
+}
