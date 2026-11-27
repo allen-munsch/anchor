@@ -28,6 +28,7 @@ in
 {
   packages = [
     pkgs.just
+    pkgs.mdbook
     pkgs.shellcheck
     pkgs.shfmt
     pkgs.yq-go
