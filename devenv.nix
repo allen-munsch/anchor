@@ -1,6 +1,6 @@
 { pkgs, lib, ... }:
 let
-  cometbftVersion = "v0.38.26";
+  cometbftVersion = "v0.40.0";
   cometbft = pkgs.callPackage ./nix/cometbft.nix { inherit cometbftVersion; };
 
   nodeIndices = lib.range 0 4;

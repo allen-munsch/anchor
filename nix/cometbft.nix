@@ -12,10 +12,10 @@ buildGoModule (finalAttrs: {
     owner = "cometbft";
     repo = "cometbft";
     rev = cometbftVersion;
-    hash = "sha256-6urWcDEMrImxPfGnlTi3qhQtcowRG0fbhkRnIuY5huE=";
+    hash = "sha256-l2UfCvUxdBWX7YT/l6j5PO4MZkOLOCOOl35R79u61BM=";
   };
 
-  vendorHash = "sha256-zE2i1xXSrKRakgTrJ8KYvLUh7DTUr6mIhcTF3HsvnE8=";
+  vendorHash = "sha256-KTdVHJ4tuqFj670roJEN+dlg0VAGWHFog/cjclytHjo=";
   subPackages = ["cmd/cometbft"];
   doCheck = false;
 
