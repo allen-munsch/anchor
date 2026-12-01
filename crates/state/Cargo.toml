@@ -6,11 +6,11 @@ version = { workspace = true }
 publish = { workspace = true }
 
 [dependencies]
-thiserror = "2.0.20"
+thiserror = "2.0.21"
 anchor-codec = { path = "../codec" }
 anchor-identity = { path = "../identity" }
 
 [dev-dependencies]
 anchor-testing = { path = "../testing" }
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 ed25519-dalek = "3.0.0"

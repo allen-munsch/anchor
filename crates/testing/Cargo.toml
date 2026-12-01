@@ -7,5 +7,5 @@ publish = { workspace = true }
 
 [dependencies]
 anchor-identity = { path = "../identity" }
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 ed25519-dalek = "3.0.0"

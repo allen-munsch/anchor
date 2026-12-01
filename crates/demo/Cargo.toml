@@ -14,11 +14,11 @@ anchor-client = { path = "../client" }
 anchor-codec = { path = "../codec" }
 anchor-did = { path = "../did" }
 anchor-identity = { path = "../identity" }
-clap = { version = "4.6.6", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 ed25519-dalek = { version = "3.0.0", features = ["rand_core"] }
-owo-colors = { version = "4.4.0", features = ["supports-colors"] }
-rand = "0.10.2"
-thiserror = "2.0.20"
+owo-colors = { version = "4.4.2", features = ["supports-colors"] }
+rand = "0.10.4"
+thiserror = "2.0.21"
 tokio = { version = "1", features = ["macros", "rt"] }
 
 [dev-dependencies]

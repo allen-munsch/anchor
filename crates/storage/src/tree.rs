@@ -3,7 +3,7 @@ use jmt::{
     KeyHash, Version,
     storage::{LeafNode, Node, NodeKey, TreeReader},
 };
-use redb::ReadableDatabase;
+use redb::{ReadableDatabase, ReadableTable};
 
 use crate::{
     schema::{HEIGHT_KEY, JMT_HISTORY_TABLE, JMT_NODES_TABLE, META_TABLE},
