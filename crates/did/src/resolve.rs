@@ -1,8 +1,5 @@
 use anchor_client::{QueryResult, RpcClient, TrustedChain, VerificationPolicy, query};
-use ssi::dids::document::{
-    Document,
-    representation::{JsonLd, json_ld::Options},
-};
+use ssi::dids::document::Document;
 
 use crate::{
     DidError,
@@ -45,11 +42,4 @@ pub async fn resolve(
         document: Box::new(build_document(&to_did(&id), &state)),
         height,
     })
-}
-
-/// Renders a DID Document as pretty-printed JSON-LD.
-pub fn to_json_pretty(document: &Document) -> Result<String, DidError> {
-    let represented = JsonLd::new(document.clone(), Options::default());
-
-    Ok(serde_json::to_string_pretty(&represented)?)
 }

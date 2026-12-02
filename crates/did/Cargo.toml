@@ -5,8 +5,12 @@ rust-version = { workspace = true }
 version = { workspace = true }
 publish = { workspace = true }
 
+[features]
+default = ["client"]
+client = ["dep:anchor-client"]
+
 [dependencies]
-anchor-client = { path = "../client" }
+anchor-client = { path = "../client", optional = true }
 anchor-identity = { path = "../identity" }
 multibase = "0.9.3"
 serde_json = "1.0.154"

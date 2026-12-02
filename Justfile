@@ -12,3 +12,9 @@ test *args:
 
 demo *args:
     cargo run -q -p anchor-demo --bin demo -- {{ args }}
+
+wasm-build:
+    wasm-pack build crates/wasm --target web
+
+wasm-test:
+    wasm-pack test --node crates/wasm

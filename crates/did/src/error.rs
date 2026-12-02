@@ -1,3 +1,4 @@
+#[cfg(feature = "client")]
 use anchor_client::ClientError;
 use thiserror::Error;
 
@@ -11,6 +12,7 @@ pub enum DidError {
     Multibase(#[from] multibase::Error),
     #[error("could not serialize DID Document: {0}")]
     Json(#[from] serde_json::Error),
+    #[cfg(feature = "client")]
     #[error(transparent)]
     Client(#[from] ClientError),
 }
