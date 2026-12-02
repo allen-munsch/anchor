@@ -1,6 +1,0 @@
-[book]
-title = "Anchor"
-src = "src"
-
-[build]
-build-dir = "../target/book"
