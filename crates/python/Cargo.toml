@@ -1,0 +1,30 @@
+[package]
+name = "anchor-python"
+edition = { workspace = true }
+rust-version = { workspace = true }
+version = { workspace = true }
+publish = { workspace = true }
+
+[lib]
+name = "_anchor"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+anchor-client = { path = "../client" }
+anchor-codec = { path = "../codec" }
+anchor-did = { path = "../did" }
+anchor-identity = { path = "../identity" }
+ed25519-dalek = { version = "3.0.0", features = ["rand_core"] }
+pyo3 = { version = "0.29.3", features = ["extension-module"] }
+rand = "0.10.4"
+tokio = { version = "1", features = ["rt-multi-thread"] }
+
+[dev-dependencies]
+anchor-commitment = { path = "../commitment" }
+anchor-proof = { path = "../proof" }
+anchor-testing = { path = "../testing" }
+anyhow = "1.0.105"
+base64 = "0.23.1"
+jmt = { version = "0.12.0", features = ["mocks"] }
+mockito = "1.7.2"
+serde_json = "1.0.154"

@@ -1,0 +1,5 @@
+# Python build artifacts (maturin develop writes the extension into python-source)
+__pycache__/
+*.pyc
+*.so
+.pytest_cache/
